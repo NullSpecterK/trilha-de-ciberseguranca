@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360" role="img" aria-labelledby="title desc">
+<title id="title">KaikySec • Trilha de Cibersegurança</title>
+<desc id="desc">Capa grafite com a rota de estudo do Linux à segurança web e detalhes vermelhos.</desc>
+<defs>
+ <linearGradient id="bg" x2="100%" y2="70%"><stop stop-color="#11131b"/><stop offset="1" stop-color="#141018"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#42404a" stroke-width="1" opacity=".34"/></pattern>
+ <linearGradient id="signal"><stop stop-color="#d44958"/><stop offset="1" stop-color="#ff9a86"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1118" height="358" rx="24" fill="url(#bg)" stroke="#36313e" stroke-width="2"/>
+<path d="M754 24H1095V336H754Z" fill="url(#grid)"/>
+<path d="M758 32V328M38 299H1082" stroke="#403843"/>
+<path d="M790 243H841L884 201H926L962 160H1001L1047 115H1080" fill="none" stroke="#621c2c" stroke-width="14" stroke-linejoin="round" opacity=".33"/>
+<path d="M790 243H841L884 201H926L962 160H1001L1047 115H1080" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#18141c" stroke="#ff8879" stroke-width="2"><circle cx="819" cy="243" r="8"/><circle cx="913" cy="201" r="8"/><circle cx="976" cy="160" r="8"/><circle cx="1060" cy="115" r="8"/></g>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#fca396"><text x="782" y="273">LINUX</text><text x="879" y="231">REDES</text><text x="947" y="191">WEB</text><text x="1008" y="84">APPSEC</text></g>
+<rect x="59" y="55" width="34" height="26" rx="6" fill="#351e25" stroke="#a84352"/>
+<path d="m69 64 6 4-6 4m10 1h6" fill="none" stroke="#ff9a86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="monospace" font-size="19" letter-spacing="2" fill="#ffb1a9"><text x="108" y="75">KAIKYSEC / ROTEIRO DE ESTUDO</text></g>
+<g font-family="sans-serif" font-weight="bold" fill="#f8f5f7"><text x="58" y="156" font-size="57">Trilha de</text><text x="56" y="226" font-size="72">Cibersegurança</text></g>
+<text x="61" y="277" font-family="sans-serif" font-size="24" fill="#cec5d0">Do primeiro comando à segurança web.</text>
+<g font-family="monospace" font-size="16" fill="#b8aebb" letter-spacing="1"><text x="61" y="332">GRATUITA / EM PORTUGUÊS</text><text x="788" y="332">14 FASES · 56 DESAFIOS</text></g>
+</svg>
