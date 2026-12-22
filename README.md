@@ -1,30 +1,37 @@
-# Trilha de Cibersegurança | KaikySec
+![KaikySec • Trilha de Cibersegurança • do Linux à segurança web](assets/trilha-capa.svg)
 
-**Trilha gratuita em português para começar em cibersegurança.** Comece com Linux e redes e avance até segurança web e AppSec, com desafios para praticar em ambientes autorizados.
+# Trilha de Cibersegurança
 
-**[Começar a estudar](https://kaikysec.vercel.app/trilha.html#comece-aqui)** · **[Baixar o aplicativo](https://github.com/NullSpecterK/kaikysec-desktop/releases)** · [Instalar pelo navegador](https://kaikysec.vercel.app/trilha.html#instalar-app)
+Um caminho gratuito em português para sair do zero. Aprenda Linux e redes, entenda como a web funciona e avance para segurança de aplicações. Em cada fase você encontra o que estudar e como praticar em laboratórios autorizados.
 
-![Trilha KaikySec aberta no computador e no celular](https://raw.githubusercontent.com/NullSpecterK/NullSpecterK/main/assets/kaikysec-desktop-mobile.webp)
+**[Começar pela Fase 01](https://kaikysec.vercel.app/trilha.html#comece-aqui)** · **[Instalar pelo navegador](https://kaikysec.vercel.app/trilha.html#instalar-app)** · **[Ver releases](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases)**
 
-## Por onde começar?
+**14 fases** · **56 desafios** · **52 livros**
 
-Abra a **Fase 01 – Linux** no site. A trilha organiza **14 fases**, **56 desafios** e **52 livros**. Dá para consultar o conteúdo sem cadastro e escolher o próximo passo sem montar um plano do zero.
+## Quer começar agora?
 
-## Downloads oficiais
+Abra **Comece Aqui**, siga para a Fase 01 e pratique os primeiros comandos no terminal. Não precisa instalar o app nem criar conta para consultar a trilha.
 
-| Sistema | Onde baixar |
-| --- | --- |
-| Windows 10/11 x64 | [Versão estável](https://github.com/NullSpecterK/kaikysec-desktop/releases/latest) · [Prévia com sincronização](https://github.com/NullSpecterK/kaikysec-desktop/releases/tag/v1.0.5-preview.1) |
-| Debian e Ubuntu amd64 | [Pacote .deb estável](https://github.com/NullSpecterK/kaikysec-desktop/releases/latest) · [Prévia com sincronização](https://github.com/NullSpecterK/kaikysec-desktop/releases/tag/v1.0.5-preview.1) |
-| Android | [Baixar APK 1.4.3](https://github.com/NullSpecterK/kaikysec-desktop/releases/tag/android-v1.4.3-preview.1) |
-| Fedora e outros sistemas | [Trilha no navegador / PWA](https://kaikysec.vercel.app/trilha.html#instalar-app) |
+<details>
+<summary>Ver a Trilha no computador e no celular</summary>
 
-Confira as notas de cada versão e os arquivos SHA-256 quando estiverem disponíveis. No Android, use a versão web para sincronizar suas anotações; o APK atual não oferece essa função.
+![Tela Comece Aqui no computador e no celular](https://raw.githubusercontent.com/NullSpecterK/NullSpecterK/main/assets/kaikysec-desktop-mobile.webp)
 
-## Ajude a melhorar a trilha
+</details>
 
-Encontrou um curso fora do ar ou uma etapa confusa? Abra uma [issue](https://github.com/NullSpecterK/kaikysec-desktop/issues) com a fase, o link e o que você esperava encontrar. Se a trilha te ajudou, deixe uma estrela para encontrá-la de novo e compartilhe com quem está começando.
+## Quer estudar offline?
 
-Este repositório reúne a **documentação pública e os instaladores oficiais**. O código-fonte completo do site não está neste repositório.
+- **Windows x64:** [baixar .exe estável](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases/download/v1.0.4-preview.1/KaikySec-Trilha-1.0.4-Windows-x64.exe) · [prévia com sincronização](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases/download/v1.0.5-preview.1/KaikySec-Trilha-1.0.5-Windows-x64.exe)
+- **Debian e Ubuntu amd64:** [baixar .deb estável](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases/download/v1.0.4-preview.1/KaikySec-Trilha-1.0.4-Linux-amd64.deb) · [prévia com sincronização](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases/download/v1.0.5-preview.1/KaikySec-Trilha-1.0.5-Linux-amd64.deb)
+- **Android:** [baixar APK 1.4.3](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases/download/android-v1.4.3-preview.1/KaikySec-Trilha-1.4.3-preview.1-Android.apk). Para sincronizar anotações no Android, use a versão web.
+- **Fedora, Arch e outros sistemas:** [usar a Trilha como app no navegador](https://kaikysec.vercel.app/trilha.html#instalar-app).
 
-Criado por [Kaiky Yoshio](https://github.com/NullSpecterK).
+Para detalhes de instalação e arquivos de verificação, veja as [notas das versões](https://github.com/NullSpecterK/trilha-de-ciberseguranca/releases).
+
+## Ajude a manter a Trilha útil
+
+[Relate um link quebrado ou uma etapa confusa](https://github.com/NullSpecterK/trilha-de-ciberseguranca/issues/new). Inclua a fase, o endereço e o que deveria abrir. Se o material te ajudou, deixe uma estrela para reencontrá-lo.
+
+Este repositório é a página pública da Trilha e dos instaladores. O código-fonte completo do site não está aqui.
+
+Projeto de [Kaiky Yoshio](https://github.com/NullSpecterK).
